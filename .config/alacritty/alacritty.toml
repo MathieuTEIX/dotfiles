@@ -30,6 +30,9 @@ history = 100000
 multiplier = 6
 
 # Colors
+[colors.primary]
+background = '#101010'
+
 [colors.normal]
 black = "#202020"
 white = "#d8d8d8"
