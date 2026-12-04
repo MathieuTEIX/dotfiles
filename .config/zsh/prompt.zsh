@@ -17,6 +17,6 @@
 
 export SDL_VIDEO_MINIMIZE_ON_FOCUS_LOSS=0
 export YSU_MESSAGE_POSITION="after"
-export PATH="$PATH:/home/mathieu/.cargo/bin"
+export PATH="$PATH:$HOME/.cargo/bin"
 
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh

@@ -15,7 +15,7 @@
 #   ▄ █▄ ▄█ █▀█ █▀▄ █▄▄
 #
 
-source /home/mathieu/.config/zsh/startup.zsh
+source $HOME/.config/zsh/startup.zsh
 
 # Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.
 # Initialization code that may require console input (password prompts, [y/n]
@@ -28,12 +28,12 @@ fi
 ZSH_THEME="p10k/powerlevel10k"
 
 source /usr/share/nvm/init-nvm.sh
-source /home/mathieu/.config/zsh/env.zsh
-source /home/mathieu/.config/zsh/prompt.zsh
-source /home/mathieu/.config/zsh/bindings.zsh
-source /home/mathieu/.config/zsh/aliases.zsh
-source /home/mathieu/.config/zsh/plugins.zsh
-source /home/mathieu/.config/zsh/preferences.zsh
+source $HOME/.config/zsh/env.zsh
+source $HOME/.config/zsh/prompt.zsh
+source $HOME/.config/zsh/bindings.zsh
+source $HOME/.config/zsh/aliases.zsh
+source $HOME/.config/zsh/plugins.zsh
+source $HOME/.config/zsh/preferences.zsh
 source $ZSH/oh-my-zsh.sh
 
 
