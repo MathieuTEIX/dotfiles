@@ -19,6 +19,7 @@
 TERM = "xterm-256color"
 
 [font]
+normal = { family = "Jetbrains Mono", style = "Semi Bold" }
 size = 12
 
 [window]
