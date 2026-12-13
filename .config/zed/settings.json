@@ -7,8 +7,56 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "agent": {
+    "default_model": {
+      "provider": "Mammouth AI",
+      "model": "claude-haiku-4-5",
+    },
+    "favorite_models": [
+      {
+        "provider": "Mammouth AI",
+        "model": "claude-haiku-4-5",
+      },
+    ],
+    "model_parameters": [],
+  },
+  "language_models": {
+    "openai_compatible": {
+      "Mammouth AI": {
+        "api_url": "https://api.mammouth.ai/v1",
+        "available_models": [
+          {
+            "name": "claude-opus-4-5",
+            "display_name": "Claude Opus 4.5",
+            "max_tokens": 200000,
+            "max_output_tokens": 64000,
+            "max_completion_tokens": 200000,
+            "capabilities": {
+              "tools": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+            },
+          },
+          {
+            "name": "claude-haiku-4-5",
+            "display_name": "Claude Haiku 4.5",
+            "max_tokens": 200000,
+            "max_output_tokens": 64000,
+            "max_completion_tokens": 200000,
+            "capabilities": {
+            "tools": true,
+            "images": true,
+            "parallel_tool_calls": false,
+            "prompt_cache_key": false,
+            },
+          },
+        ]
+      }
+    }
+  },
   "project_panel": {
-    "dock": "left"
+    "dock": "right"
   },
   "agent_ui_font_size": 17.0,
   "cli_default_open_behavior": "existing_window",
@@ -23,7 +71,7 @@
   "buffer_font_size": 17.0,
   "theme": {
     "mode": "system",
-    "light": "Dawnfox - blurred",
+    "light": "macOS Classic Light",
     "dark": "Carbonfox - blurred"
   },
 

@@ -15,4 +15,7 @@
 #    ▄█ ░█░ █▀█ █▀▄ ░█░ █▄█ █▀▀ ▄ █▄ ▄█ █▀█
 #
 
-fastfetch
+if (( COLUMNS > 40 )); then
+    fastfetch
+fi
+
